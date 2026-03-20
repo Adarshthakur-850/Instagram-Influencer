@@ -9,10 +9,15 @@ A data-driven Machine Learning project designed to analyze Instagram influencers
 This project focuses on extracting meaningful insights from Instagram influencer data using data science and machine learning techniques.
 
 It helps in:
-- Identifying high-performing influencers
+- Identifying high-performing influencers<img width="906" height="455" alt="Screenshot 2026-02-05 190745" src="https://github.com/user-attachments/assets/41e08e48-644e-4c62-9a3b-985244c4319c" />
+
 - Analyzing engagement trends
 - Predicting influencer growth and reach
 - Supporting marketing and brand decisions
+
+---
+
+![Uploading Screenshot 2026-02-05 190745.png…]()
 
 ---
 
