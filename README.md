@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Instagram Influencer Analysis
 
 ## Overview
@@ -25,3 +26,7 @@ This project analyzes Instagram influencer performance using engagement metrics 
    ```bash
    python main.py
    ```
+=======
+# Instagram-Influencer
+ml project
+>>>>>>> 2222586ad060a869f63face1cab7aa51e8e8f153
